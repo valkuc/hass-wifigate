@@ -2,8 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "WifiGate",
-        "description": "WifiGate controller setup.",
+        "title": "WIFIGATE",
+        "description": "WIFIGATE controller setup.",
         "data": {
           "name": "Device name",
           "host": "Host[:Port]",
@@ -13,8 +13,8 @@
         }
       },
       "reconfigure": {
-        "title": "WifiGate",
-        "description": "WifiGate controller reconfigure.",
+        "title": "WIFIGATE",
+        "description": "WIFIGATE controller reconfigure.",
         "data": {
           "name": "Device name",
           "host": "Host[:Port]",

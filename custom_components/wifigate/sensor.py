@@ -1,4 +1,4 @@
-"""Support for WifiGate sensor entities."""
+"""Support for sensor entities."""
 
 import logging
 

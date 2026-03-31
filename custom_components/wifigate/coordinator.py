@@ -1,4 +1,4 @@
-"""Support for WifiGate coordinator."""
+"""Support coordinator."""
 
 from datetime import timedelta
 import logging
@@ -27,7 +27,7 @@ from .const import (
 
 
 class WifigateDataUpdateCoordinator(DataUpdateCoordinator):
-    """Class to manage fetching data from the WifiGate API."""
+    """Class to manage fetching data from the controller API."""
 
     def __init__(self, hass: HomeAssistant, entry: ConfigEntry):
         """Initialize coordinator."""

@@ -1,4 +1,4 @@
-"""Support for WifiGate button entities."""
+"""Support for controller button entities."""
 
 import logging
 

@@ -2,8 +2,8 @@
   "config": {
     "step": {
       "user": {
-        "title": "WifiGate",
-        "description": "Настройка подключения к контроллеру WifiGate.",
+        "title": "WIFIGATE",
+        "description": "Настройка подключения к контроллеру WIFIGATE.",
         "data": {
           "name": "Название устройства",
           "host": "Хост[:Порт]",
@@ -13,8 +13,8 @@
         }
       },
       "reconfigure": {
-        "title": "WifiGate",
-        "description": "Переконфигурация подключения к контроллеру WifiGate.",
+        "title": "WIFIGATE",
+        "description": "Переконфигурация подключения к контроллеру WIFIGATE.",
         "data": {
           "name": "Название устройства",
           "host": "Хост[:Порт]",

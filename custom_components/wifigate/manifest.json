@@ -1,6 +1,6 @@
 {
   "domain": "wifigate",
-  "name": "WifiGate",
+  "name": "WIFIGATE",
   "codeowners": ["@valkuc"],
   "config_flow": true,
   "documentation": "https://github.com/valkuc/hass-wifigate",
@@ -9,7 +9,7 @@
   "issue_tracker": "https://github.com/valkuc/hass-wifigate/issues",
   "ssdp": [
     {
-      "manufacturer": "WifiGate"
+      "manufacturer": "WIFIGATE"
     }
   ],
   "version": "0.0.2",

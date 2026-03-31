@@ -1,4 +1,4 @@
-"""WifiGate config flow."""
+"""Config flow."""
 
 import logging
 import re
@@ -39,7 +39,7 @@ _LOGGER = logging.getLogger(__name__)
 
 
 class WifigateConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
-    """WifiGate config flow."""
+    """Config flow."""
 
     VERSION = 1
 

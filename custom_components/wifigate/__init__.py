@@ -1,4 +1,4 @@
-"""WifiGate integration."""
+"""WIFIGATE integration."""
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import Platform
@@ -10,7 +10,7 @@ PLATFORMS: list[Platform] = [Platform.SENSOR, Platform.BUTTON]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
-    """Set up WifiGate from a config entry."""
+    """Set up from a config entry."""
 
     coordinator = WifigateDataUpdateCoordinator(hass, entry)
     await coordinator.async_config_entry_first_refresh()

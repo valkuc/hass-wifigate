@@ -1,7 +1,7 @@
-"""Constants for the WifiGate integration."""
+"""Constants."""
 
 DOMAIN = "wifigate"
-NAME = "WifiGate"
+NAME = "WIFIGATE"
 
 # Configuration keys
 CONF_NAME = "name"
